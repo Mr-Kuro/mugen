@@ -1,0 +1,19 @@
+.form {
+  display: flex;
+  flex-flow: column wrap;
+  margin: 0.5rem auto;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #ccc;
+}
+
+.form_inputs {
+  border-radius: 3px;
+  width: 80%;
+  max-width: 25rem;
+}
+
+.submitButton {
+  margin: 0.5rem auto;
+  padding: 1rem 4rem;
+}

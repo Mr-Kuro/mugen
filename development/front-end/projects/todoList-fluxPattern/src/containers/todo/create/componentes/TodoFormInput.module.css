@@ -1,0 +1,42 @@
+.inputs {
+  display: flex;
+  flex-flow: column;
+  justify-content: start;
+  align-items: start;
+}
+
+.inputs label {
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.inputs input,
+.inputs textarea, 
+.inputs select {
+  width: 95%;
+  max-width: 95%;
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  border: solid #fff;
+  border-width: 0 0 1px;
+  border-radius: 3px;
+  transition: all .5s;
+  
+}
+
+.inputs select {
+  width: 40%;
+}
+
+.inputs textarea {
+  height: 5rem;
+  max-height: 15rem;
+}
+.inputs input:focus,
+.inputs textarea:focus,
+.inputs select:focus {
+  border: #fff solid 1px;
+  outline: none;
+}
+

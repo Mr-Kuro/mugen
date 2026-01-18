@@ -1,0 +1,42 @@
+.fields {
+  display: flex;
+  flex-flow: column;
+  justify-content: start;
+  align-items: start;
+}
+
+.fields label {
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.fields input,
+.fields textarea, 
+.fields select {
+  width: 95%;
+  max-width: 95%;
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  border: solid #fff;
+  border-width: 0 0 1px;
+  border-radius: 3px;
+  transition: all .5s;
+  
+}
+
+.fields select {
+  width: 40%;
+}
+
+.fields textarea {
+  height: 5rem;
+  max-height: 15rem;
+}
+.fields input:focus,
+.fields textarea:focus,
+.fields select:focus {
+  border: #fff solid 1px;
+  outline: none;
+}
+

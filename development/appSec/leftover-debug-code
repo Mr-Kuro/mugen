@@ -1,0 +1,7 @@
+# Leftover Debug Code
+
+This rule checks for leftover debug code in the application. Debug code can be used to log information to the console or to display information in the UI. This can be useful during development, but it should not be present in production code. Debug code can expose sensitive information or create security vulnerabilities.
+
+Do not leave debug statements that could be executed in the source code. Ensure that all debug functionality and information is removed as a part of the production build process. Remove debug code before deploying the application.
+
+Developers tend to write verbose comments during development with some useful information in them. It's important to remove all the unnecessary sensitive information from the code before sending it to the production environment.
